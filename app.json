@@ -9,6 +9,7 @@
     "userInterfaceStyle": "automatic",
     "icon": "./assets/images/icon.png",
     "android": {
+      "package": "com.rogue213ss.nook",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

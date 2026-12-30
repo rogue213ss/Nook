@@ -40,3 +40,12 @@ No source code, tests, configuration, dependencies, or assets. No database table
 - `LEGAL_AND_PLATFORM_OBLIGATIONS.md`: new.
 
 Where the first summary mentions birth dates or store signals, this section replaces it. No code changed. ChatGPT has not reviewed either amendment.
+
+## Third amendment: Antigravity handover reconciliation (30 December 2026)
+
+- Initialized Git repository on `main` (baseline commit `808726e`, pushed to `https://github.com/rogue213ss/Nook.git`). Original archive preserved outside the repo.
+- Aligned `jest` (`~30.5.2`) and `@types/jest` (`30.0.0`) with Expo SDK 58; documented all 5 root dependency advisories without downgrading Expo.
+- Added `android.package` (`com.rogue213ss.nook`) in `app.json` and documented Android development requirements in `README.md`.
+- Added **ADR-007** (`ARCHITECTURE_DECISIONS.md`): Antigravity replaces Claude as Reviewer 1; ChatGPT remains Reviewer 2 (supersedes ADR-002 without rewriting it).
+- Updated `ENGINEERING_STANDARDS.md`, `DEVELOPMENT_WORKFLOW.md`, `PROJECT_AUDIT.md` (resolved stale `PA-02`, `PA-03`, `PA-08`; updated `PA-04`, `PA-05`), and `DEPENDENCIES.md`.
+- ChatGPT has not reviewed this amendment yet. No application source code, database tables, auth, or age policy behavior changed.

@@ -27,7 +27,15 @@ npm start
 
 **Option B: emulator.** Install Android Studio, create a virtual device in Device Manager, set `ANDROID_HOME` (usually `%LOCALAPPDATA%\Android\Sdk`), and add `platform-tools` to `PATH`. Start the emulator, then run `npm run android`.
 
-A local native build (`npx expo run:android`) also needs a JDK supported by the React Native version. See the Expo documentation for the current requirement. Set `android.package` in `app.json` to your own identifier before the first native or store build.
+A local native build (`npx expo run:android`) also needs a JDK supported by the React Native version. See the Expo documentation for the current requirement. The Android package identifier is set to `com.rogue213ss.nook` in `app.json` (`android.package`).
+
+### Android development environment checklist (Windows)
+
+- **JDK** installed and `java` available on `PATH` (for Gradle / native Android builds).
+- **Android Studio** with Android SDK, build tools, and a configured virtual device (or physical device with USB debugging).
+- **`ANDROID_HOME`** environment variable set (typically `%LOCALAPPDATA%\Android\Sdk`).
+- **`%ANDROID_HOME%\platform-tools`** added to `PATH` so `adb` is available.
+- **Note (30 December 2026 handover machine):** JDK, Android Studio, Android SDK, `ANDROID_HOME`, and `adb` are not currently installed on this workstation. JavaScript/TypeScript checks and Expo Go work without them, but local emulator and `npx expo run:android` builds require installing these tools (or using cloud builds via EAS once configured).
 
 ## Environment variables
 
